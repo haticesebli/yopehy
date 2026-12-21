@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Yopehy web consulting</title>
+<meta name="description" content="Book a free 20-minute call with Yopehy, a remote web consultancy based in Buffalo, NY.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
+<link rel="stylesheet" href="styles.css">
+<!-- Turns animation on, unless the visitor's device asks for less motion -->
+<script>if (matchMedia("(prefers-reduced-motion: no-preference)").matches) document.documentElement.classList.add("anim");</script>
+<script src="site.js" defer onerror="document.documentElement.classList.remove('anim')"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- DRAFT: delete this bar on all three pages before launch. -->
+<p class="draft">Draft. Timings and terms are suggestions.</p>
+
+<header class="wrap bar">
+  <a class="logo" href="index.html">yopehy<small>web consulting</small></a>
+  <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+  <a class="btn dark" href="contact.html">Book a call</a>
+</header>
+
+<main id="main">
+  <section class="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="tag">Contact us</p>
+        <h1>Let's talk about your project</h1>
+        <p class="lead">Fill in the form to tell us about your project. The first 20-minute call is free.</p>
+        <h2>What to expect</h2>
+        <ul class="expect">
+          <li>We'll listen first, then ask questions.</li>
+          <li>You'll get honest advice in plain language.</li>
+          <li>You'll leave knowing what to do next, even if it isn't with us.</li>
+        </ul>
+      </div>
+
+      <form id="contact-form" class="card">
+        <p class="note full">Fields marked * are required.</p>
+        <div><label for="name">First name *</label><input id="name" name="First name" autocomplete="given-name" required></div>
+        <div><label for="company">Company name</label><input id="company" name="Company" autocomplete="organization"></div>
+        <div><label for="email">Email *</label><input id="email" name="Email" type="email" autocomplete="email" required></div>
+        <div><label for="phone">Phone number</label><input id="phone" name="Phone" type="tel" autocomplete="tel"></div>
+        <div><label for="industry">Industry *</label><select id="industry" name="Industry" required><option value="">Choose one</option><option>Local services</option><option>Shop or online store</option><option>Restaurant or cafe</option><option>Health and wellness</option><option>Nonprofit</option><option>Startup</option><option>Other</option></select></div>
+        <div><label for="budget">Project budget *</label><select id="budget" name="Budget" required><option value="">Choose one</option><option>Under $1,500</option><option>$1,500 to $5,000</option><option>$5,000 to $10,000</option><option>Over $10,000</option><option>Monthly service</option><option>Not sure yet</option></select></div>
+        <div class="full"><label for="message">Tell us about your project *</label><textarea id="message" name="Project" rows="4" required></textarea></div>
+        <div class="full send">
+          <button class="btn dark" type="submit">Write the email</button>
+          <p class="note" id="form-note" role="status">This opens your email app with your answers filled in. Press send there to reach us.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="logo" href="index.html">yopehy<small>web consulting</small></a>
+      <p>Based in Buffalo, NY.<br>Working remotely with clients anywhere.</p>
+    </div>
+    <div>
+      <h2>Company</h2>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#who">Who we help</a>
+      <a href="index.html#approach">Our approach</a>
+    </div>
+    <div>
+      <h2>Get started</h2>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+<script src="contact.js"></script>
+</body>
+</html>
